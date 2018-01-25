@@ -4,7 +4,7 @@
 ### Stage One:
 
 1. At the first screen press `Enter`
-![First Screen](https://goo.gl/2gZ6g7)
+![First Screen](https://goo.gl/M4XsTU)
 2. Press `Enter` again to choose 
 
 ***
