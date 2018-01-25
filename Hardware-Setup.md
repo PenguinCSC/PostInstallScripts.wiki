@@ -10,3 +10,4 @@
 _**Plug in the Ubuntu Installation Media**_
 
 6. Save the changes and Reboot (usually F10).
+7. At the Motherboard's Logo press the Boot Menu key (usually F8 or F12) and choose to boot from USB.
