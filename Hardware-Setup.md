@@ -1,6 +1,6 @@
 **This guide assumes you've made sure the all Hardware components are usable and in working condition**
 
-## BIOS
+### BIOS
 1. Update the Motherboard's BIOS to the latest version available.
 2. Load default values.
 3. Set time.
