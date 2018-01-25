@@ -9,4 +9,4 @@
 
 _**Plug in the Ubuntu Installation Media**_
 
-6. Save the changes and Reboot (usually F10)
+6. Save the changes and Reboot (usually F10).
